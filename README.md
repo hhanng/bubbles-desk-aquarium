@@ -79,7 +79,8 @@ a conversion and collects it a few frames later.
 </p>
 
 Two printed halves, 72 × 58 × 89 mm, joined by four corner pins — no screws.
-Open top, like a real tank, so the wiring drops in from above.
+Open top, like a real tank, so the wiring drops in from above, plus a separate
+lid that sits on the rim and keeps the dust out.
 
 Sizing it is the part that's easy to get wrong. The first version was
 58 × 42 × 66 mm and the bundle of 20 cm jumpers simply would not fit. If you
@@ -89,6 +90,8 @@ gives roughly double that.
 
 - [`hardware/tank_front.stl`](hardware/tank_front.stl) — window and screen pocket
 - [`hardware/tank_back.stl`](hardware/tank_back.stl) — USB slot and sensor port
+- [`hardware/tank_lid.stl`](hardware/tank_lid.stl) — lid; print it flat, lip facing up,
+  no supports
 - [`hardware/generate_case.py`](hardware/generate_case.py) — the parametric
   script both come from; edit the dimensions at the top and re-run
 
