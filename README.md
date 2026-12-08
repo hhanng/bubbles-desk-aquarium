@@ -56,7 +56,7 @@ transistor keeps 5 V away from the ESP32's pin.
 
 ## Firmware
 
-[`firmware/bubbles_clock.ino`](firmware/bubbles_clock.ino) — Arduino IDE, board
+[`firmware/bubbles_clock/bubbles_clock.ino`](firmware/bubbles_clock/bubbles_clock.ino) — Arduino IDE, board
 "ESP32 Dev Module".
 
 Libraries: `Adafruit_GFX`, `Adafruit_SH110X`, `OneWire`, `DallasTemperature`.
