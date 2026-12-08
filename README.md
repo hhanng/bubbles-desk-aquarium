@@ -61,9 +61,21 @@ transistor keeps 5 V away from the ESP32's pin.
 
 Libraries: `Adafruit_GFX`, `Adafruit_SH110X`, `OneWire`, `DallasTemperature`.
 
-Fill in your WiFi at the top of the sketch. You can list more than one network —
-it tries each in turn, so a home router and a phone hotspot can both be there.
-ESP32 only sees 2.4 GHz networks.
+Copy `config.example.h` to `config.h` (same folder) and fill in your WiFi. `config.h`
+is git-ignored, so passwords never get published. You can list more than one
+network — it tries each in turn, so a home router and a phone hotspot can both be
+there. ESP32 only sees 2.4 GHz networks.
+
+### Custom pets over WiFi
+
+The goldfish is the default, but the sketch also checks every 10 seconds for a new
+pet from [Bubbles Studio](https://github.com/hhanng/bubbles-studio) — a web app where
+you draw a 32 × 24 pixel animal (or turn a picture into one) and send it to your tank.
+The check runs in a background task on the ESP32's second core so the slow HTTPS
+handshake never freezes the animation. A new pet is saved to flash, so it survives a
+power cut, and an empty sprite brings the goldfish back. Fill in `STUDIO_URL`,
+`STUDIO_KEY` and `DEVICE_CODE` in `config.h` to turn it on (leave `DEVICE_CODE` empty
+to keep it off).
 
 The temperature read is asynchronous: the DS18B20 takes about 94 ms to convert
 at 9-bit resolution, which would stutter the animation, so the sketch kicks off
